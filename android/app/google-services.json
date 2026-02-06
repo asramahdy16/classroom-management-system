@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "894607503033",
+    "project_id": "classroom-management-dd891",
+    "storage_bucket": "classroom-management-dd891.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894607503033:android:a2f83a2611f2d428aff568",
+        "android_client_info": {
+          "package_name": "com.smp_pembangunan.evaluasi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuB2UBRc0UwEd_TpHJD_IHwQaOkwWVGAk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
